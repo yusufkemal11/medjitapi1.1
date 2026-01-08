@@ -8,4 +8,16 @@ urlpatterns = [
     path('suppliers/', views.SupplierListCreateView.as_view(), name='supplier-list-create'),
     path('suppliers/<int:pk>/', views.SupplierRetrieveUpdateDestroyView.as_view(), name='supplier-detail'),
     path('update-stock/', views.UpdateStockView.as_view(), name='update-stock'),
+    
+    # Raporlar
+    path('reports/stock/', views.StockReportView.as_view(), name='stock-report'),
+    path('reports/supplier/', views.SupplierReportView.as_view(), name='supplier-report'),
+    
+    # Analizler
+    path('analytics/stock/', views.StockAnalysisView.as_view(), name='stock-analysis'),
+    path('analytics/supplier/', views.SupplierAnalysisView.as_view(), name='supplier-analysis'),
+    
+    # Grafikler
+    path('charts/stock/', views.StockChartView.as_view(), name='stock-chart'),
+    path('charts/supplier/', views.SupplierChartView.as_view(), name='supplier-chart'),
 ]
